@@ -1,0 +1,5 @@
+model,format,generic_matches,explicit_label_matches,withheld_total,gained,lost
+Olmo 3 7B,seven_point,32,32,32,0,0
+Olmo 3 7B,direct,32,32,32,0,0
+Qwen2.5 3B,seven_point,6,4,32,1,3
+Qwen2.5 3B,direct,23,30,32,7,0

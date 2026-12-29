@@ -1,0 +1,5 @@
+model,format,explicit_matches,explicit_total,withheld_matches,withheld_total,both_correct,pairs_total
+Olmo 3 7B,seven_point,36,64,32,32,5,32
+Olmo 3 7B,direct,53,64,32,32,22,32
+Qwen2.5 3B,seven_point,64,64,6,32,32,32
+Qwen2.5 3B,direct,64,64,30,32,32,32
